@@ -1,0 +1,616 @@
+[
+  {
+    "timestamp": "2025-12-15T15:53:14.027848Z",
+    "session_id": "a03d449e-6342-45c2-80a9-07ab81691bb9",
+    "ip_address": "127.0.0.1",
+    "event_type": "connection"
+  },
+  {
+    "timestamp": "2025-12-15T15:53:44.038154Z",
+    "session_id": "a03d449e-6342-45c2-80a9-07ab81691bb9",
+    "ip_address": "127.0.0.1",
+    "event_type": "disconnection"
+  },
+  {
+    "timestamp": "2025-12-15T16:02:01.200051Z",
+    "session_id": "552ced9a-d9be-45a5-8670-daddd6e56ff1",
+    "ip_address": "127.0.0.1",
+    "event_type": "connection"
+  },
+  {
+    "timestamp": "2025-12-15T16:02:31.204652Z",
+    "session_id": "552ced9a-d9be-45a5-8670-daddd6e56ff1",
+    "ip_address": "127.0.0.1",
+    "event_type": "disconnection"
+  },
+  {
+    "timestamp": "2025-12-15T16:04:46.261159Z",
+    "session_id": "a8bcc387-8cc7-434e-9924-1fcc0fa3f889",
+    "ip_address": "127.0.0.1",
+    "event_type": "connection"
+  },
+  {
+    "timestamp": "2025-12-15T16:05:16.266992Z",
+    "session_id": "a8bcc387-8cc7-434e-9924-1fcc0fa3f889",
+    "ip_address": "127.0.0.1",
+    "event_type": "disconnection"
+  },
+  {
+    "timestamp": "2025-12-15T16:08:14.928894Z",
+    "session_id": "3c6e5394-828b-4772-b00c-c467007b73d0",
+    "ip_address": "127.0.0.1",
+    "event_type": "connection"
+  },
+  {
+    "timestamp": "2025-12-15T16:08:21.415000Z",
+    "session_id": "3c6e5394-828b-4772-b00c-c467007b73d0",
+    "ip_address": "127.0.0.1",
+    "event_type": "auth_attempt",
+    "username": "anyuser",
+    "password": "password"
+  },
+  {
+    "timestamp": "2025-12-15T16:09:29.182321Z",
+    "session_id": "6ecedab5-0d93-4d2f-8af1-ef8d443eb77a",
+    "ip_address": "127.0.0.1",
+    "event_type": "connection"
+  },
+  {
+    "timestamp": "2025-12-15T16:09:32.056247Z",
+    "session_id": "6ecedab5-0d93-4d2f-8af1-ef8d443eb77a",
+    "ip_address": "127.0.0.1",
+    "event_type": "auth_attempt",
+    "username": "anyuser",
+    "password": "1234"
+  },
+  {
+    "timestamp": "2025-12-15T16:09:40.610713Z",
+    "session_id": "6ecedab5-0d93-4d2f-8af1-ef8d443eb77a",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "ls",
+    "response": "bash: ls: command not found"
+  },
+  {
+    "timestamp": "2025-12-15T16:09:52.101683Z",
+    "session_id": "6ecedab5-0d93-4d2f-8af1-ef8d443eb77a",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "pwd",
+    "response": "bash: pwd: command not found"
+  },
+  {
+    "timestamp": "2025-12-15T16:10:01.398581Z",
+    "session_id": "6ecedab5-0d93-4d2f-8af1-ef8d443eb77a",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "whoami",
+    "response": "bash: whoami: command not found"
+  },
+  {
+    "timestamp": "2025-12-15T16:12:50.114896Z",
+    "session_id": "73da622a-c600-48a8-b2c5-841ab2e43bdc",
+    "ip_address": "127.0.0.1",
+    "event_type": "disconnection"
+  },
+  {
+    "timestamp": "2025-12-15T16:16:38.038918Z",
+    "session_id": "a910657b-d027-4dac-a2df-2d88d3f98cc6",
+    "ip_address": "127.0.0.1",
+    "event_type": "connection"
+  },
+  {
+    "timestamp": "2025-12-15T16:16:42.238504Z",
+    "session_id": "a910657b-d027-4dac-a2df-2d88d3f98cc6",
+    "ip_address": "127.0.0.1",
+    "event_type": "auth_attempt",
+    "username": "anyuser",
+    "password": "1234"
+  },
+  {
+    "timestamp": "2025-12-15T16:16:46.365212Z",
+    "session_id": "a910657b-d027-4dac-a2df-2d88d3f98cc6",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "ls",
+    "response": "bash: ls: command not found"
+  },
+  {
+    "timestamp": "2025-12-15T16:16:57.392470Z",
+    "session_id": "a910657b-d027-4dac-a2df-2d88d3f98cc6",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "whoami",
+    "response": "bash: whoami: command not found"
+  },
+  {
+    "timestamp": "2025-12-15T16:17:46.639145Z",
+    "session_id": "a910657b-d027-4dac-a2df-2d88d3f98cc6",
+    "ip_address": "127.0.0.1",
+    "event_type": "disconnection"
+  },
+  {
+    "timestamp": "2025-12-15T16:18:33.401824Z",
+    "session_id": "8f721004-553d-4ed8-bae1-59de5db00463",
+    "ip_address": "127.0.0.1",
+    "event_type": "connection"
+  },
+  {
+    "timestamp": "2025-12-15T16:18:40.547487Z",
+    "session_id": "8f721004-553d-4ed8-bae1-59de5db00463",
+    "ip_address": "127.0.0.1",
+    "event_type": "auth_attempt",
+    "username": "anyuser",
+    "password": "password"
+  },
+  {
+    "timestamp": "2025-12-15T16:18:55.818156Z",
+    "session_id": "8f721004-553d-4ed8-bae1-59de5db00463",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "ls",
+    "response": "Desktop\nDocuments\nDownloads\nMusic\nPictures\nPublic\nTemplates\nVideos"
+  },
+  {
+    "timestamp": "2025-12-15T16:19:41.685976Z",
+    "session_id": "9c011b46-06a0-4fec-893d-f4f6f5af95be",
+    "ip_address": "127.0.0.1",
+    "event_type": "connection"
+  },
+  {
+    "timestamp": "2025-12-15T16:19:46.137931Z",
+    "session_id": "9c011b46-06a0-4fec-893d-f4f6f5af95be",
+    "ip_address": "127.0.0.1",
+    "event_type": "auth_attempt",
+    "username": "anyuser",
+    "password": "1234"
+  },
+  {
+    "timestamp": "2025-12-15T16:19:50.918278Z",
+    "session_id": "9c011b46-06a0-4fec-893d-f4f6f5af95be",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "ls",
+    "response": "Desktop\nDocuments\nDownloads\nMusic\nPictures\nPublic\nTemplates\nVideos"
+  },
+  {
+    "timestamp": "2025-12-15T16:19:58.254225Z",
+    "session_id": "9c011b46-06a0-4fec-893d-f4f6f5af95be",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "whoami",
+    "response": "user"
+  },
+  {
+    "timestamp": "2025-12-15T16:20:15.720657Z",
+    "session_id": "9c011b46-06a0-4fec-893d-f4f6f5af95be",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "cd documents",
+    "response": "bash: cd: command not found"
+  },
+  {
+    "timestamp": "2025-12-15T16:20:30.503071Z",
+    "session_id": "9c011b46-06a0-4fec-893d-f4f6f5af95be",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "cd",
+    "response": "bash: cd: too many arguments"
+  },
+  {
+    "timestamp": "2025-12-15T16:20:48.849042Z",
+    "session_id": "9c011b46-06a0-4fec-893d-f4f6f5af95be",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "cd Music",
+    "response": "bash: cd: command not found"
+  },
+  {
+    "timestamp": "2025-12-15T16:20:58.859638Z",
+    "session_id": "9c011b46-06a0-4fec-893d-f4f6f5af95be",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "CD Music",
+    "response": "bash: CD: command not found"
+  },
+  {
+    "timestamp": "2025-12-15T16:21:04.889862Z",
+    "session_id": "9c011b46-06a0-4fec-893d-f4f6f5af95be",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "ls",
+    "response": "Desktop\nDocuments\nDownloads\nMusic\nPictures\nPublic\nTemplates\nVideos"
+  },
+  {
+    "timestamp": "2025-12-15T16:21:15.478018Z",
+    "session_id": "9c011b46-06a0-4fec-893d-f4f6f5af95be",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "pwd",
+    "response": "/home/user"
+  },
+  {
+    "timestamp": "2025-12-15T16:21:27.215264Z",
+    "session_id": "9c011b46-06a0-4fec-893d-f4f6f5af95be",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "ip addr",
+    "response": "1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000\n    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00\n    inet 127.0.0.1/8 scope host lo\n       valid_lft forever preferred_lft forever\n    inet6 ::1/128 scope host \n       valid_lft forever preferred_lft forever\n2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP group default qlen 1000\n    link/ether 02:42:ac:12:00:02 brd ff:ff:ff:ff:ff:ff\n    inet 172.18.0.2/16 metric 100 brd 172.18.255.255 scope global dynamic eth0\n       valid_lft 3390s preferred_lft 3390s\n    inet6 fe80::42:acff:fe12:2/64 scope link \n       valid_lft forever preferred_lft forever"
+  },
+  {
+    "timestamp": "2025-12-15T16:23:55.835982Z",
+    "session_id": "8f721004-553d-4ed8-bae1-59de5db00463",
+    "ip_address": "127.0.0.1",
+    "event_type": "disconnection"
+  },
+  {
+    "timestamp": "2025-12-15T16:25:00.679113Z",
+    "session_id": "b4a0b1de-b3d6-4db3-968c-e6e145a2adad",
+    "ip_address": "127.0.0.1",
+    "event_type": "connection"
+  },
+  {
+    "timestamp": "2025-12-15T16:25:07.437363Z",
+    "session_id": "b4a0b1de-b3d6-4db3-968c-e6e145a2adad",
+    "ip_address": "127.0.0.1",
+    "event_type": "auth_attempt",
+    "username": "anyuser",
+    "password": "test123"
+  },
+  {
+    "timestamp": "2025-12-15T16:25:30.150792Z",
+    "session_id": "b4a0b1de-b3d6-4db3-968c-e6e145a2adad",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "cd Documents",
+    "response": "bash: cd: command not found"
+  },
+  {
+    "timestamp": "2025-12-15T16:25:45.287419Z",
+    "session_id": "b4a0b1de-b3d6-4db3-968c-e6e145a2adad",
+    "ip_address": "127.0.0.1",
+    "event_type": "disconnection"
+  },
+  {
+    "timestamp": "2025-12-15T16:27:17.720643Z",
+    "session_id": "6e4b5472-b8c7-414b-832a-875b5285a0cd",
+    "ip_address": "127.0.0.1",
+    "event_type": "connection"
+  },
+  {
+    "timestamp": "2025-12-15T16:27:25.662586Z",
+    "session_id": "6e4b5472-b8c7-414b-832a-875b5285a0cd",
+    "ip_address": "127.0.0.1",
+    "event_type": "auth_attempt",
+    "username": "anyuser",
+    "password": "password"
+  },
+  {
+    "timestamp": "2025-12-15T16:27:45.582605Z",
+    "session_id": "6e4b5472-b8c7-414b-832a-875b5285a0cd",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "cd Documents",
+    "response": "bash: cd: command not found"
+  },
+  {
+    "timestamp": "2025-12-15T16:28:43.825883Z",
+    "session_id": "896f179e-ad66-4586-8bcc-527fe50a9f36",
+    "ip_address": "127.0.0.1",
+    "event_type": "connection"
+  },
+  {
+    "timestamp": "2025-12-15T16:28:52.187443Z",
+    "session_id": "896f179e-ad66-4586-8bcc-527fe50a9f36",
+    "ip_address": "127.0.0.1",
+    "event_type": "auth_attempt",
+    "username": "anyuser",
+    "password": "test"
+  },
+  {
+    "timestamp": "2025-12-15T16:29:13.783482Z",
+    "session_id": "896f179e-ad66-4586-8bcc-527fe50a9f36",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "cd Documents",
+    "response": "bash: cd: command not found"
+  },
+  {
+    "timestamp": "2025-12-15T16:30:14.629381Z",
+    "session_id": "fc58cefd-cb9b-4757-ac08-c7e24f3379ed",
+    "ip_address": "127.0.0.1",
+    "event_type": "connection"
+  },
+  {
+    "timestamp": "2025-12-15T16:30:22.263194Z",
+    "session_id": "fc58cefd-cb9b-4757-ac08-c7e24f3379ed",
+    "ip_address": "127.0.0.1",
+    "event_type": "auth_attempt",
+    "username": "anyuser",
+    "password": "password"
+  },
+  {
+    "timestamp": "2025-12-15T16:30:40.241930Z",
+    "session_id": "fc58cefd-cb9b-4757-ac08-c7e24f3379ed",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "cd Documents",
+    "response": "bash: cd: command not found"
+  },
+  {
+    "timestamp": "2025-12-15T16:32:10.141556Z",
+    "session_id": "b551dfe7-e91d-47e3-a339-5f9c153cdc93",
+    "ip_address": "127.0.0.1",
+    "event_type": "connection"
+  },
+  {
+    "timestamp": "2025-12-15T16:32:20.280583Z",
+    "session_id": "b551dfe7-e91d-47e3-a339-5f9c153cdc93",
+    "ip_address": "127.0.0.1",
+    "event_type": "auth_attempt",
+    "username": "anyuser",
+    "password": "test"
+  },
+  {
+    "timestamp": "2025-12-15T16:32:40.141598Z",
+    "session_id": "b551dfe7-e91d-47e3-a339-5f9c153cdc93",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "cd Documents",
+    "response": "bash: cd: command not found"
+  },
+  {
+    "timestamp": "2025-12-15T16:33:55.414889Z",
+    "session_id": "98c3b745-8d78-47df-bb95-bdb20314e4a1",
+    "ip_address": "127.0.0.1",
+    "event_type": "connection"
+  },
+  {
+    "timestamp": "2025-12-15T16:34:04.186018Z",
+    "session_id": "98c3b745-8d78-47df-bb95-bdb20314e4a1",
+    "ip_address": "127.0.0.1",
+    "event_type": "auth_attempt",
+    "username": "anyuser",
+    "password": "password"
+  },
+  {
+    "timestamp": "2025-12-15T16:34:20.253090Z",
+    "session_id": "98c3b745-8d78-47df-bb95-bdb20314e4a1",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "cd Documents",
+    "response": ""
+  },
+  {
+    "timestamp": "2025-12-15T16:34:36.313915Z",
+    "session_id": "98c3b745-8d78-47df-bb95-bdb20314e4a1",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "pwd",
+    "response": "/home/user/Documents"
+  },
+  {
+    "timestamp": "2025-12-15T16:34:44.349036Z",
+    "session_id": "98c3b745-8d78-47df-bb95-bdb20314e4a1",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "ls",
+    "response": "bash: ls: command not found"
+  },
+  {
+    "timestamp": "2025-12-15T16:36:16.253826Z",
+    "session_id": "efa109a2-6eb7-4f3c-b383-580298e942f4",
+    "ip_address": "127.0.0.1",
+    "event_type": "connection"
+  },
+  {
+    "timestamp": "2025-12-15T16:36:18.880727Z",
+    "session_id": "efa109a2-6eb7-4f3c-b383-580298e942f4",
+    "ip_address": "127.0.0.1",
+    "event_type": "auth_attempt",
+    "username": "anyuser",
+    "password": "1234"
+  },
+  {
+    "timestamp": "2025-12-15T16:36:27.903618Z",
+    "session_id": "efa109a2-6eb7-4f3c-b383-580298e942f4",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "ls",
+    "response": "bash: ls: command not found"
+  },
+  {
+    "timestamp": "2025-12-15T16:36:34.340305Z",
+    "session_id": "efa109a2-6eb7-4f3c-b383-580298e942f4",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "ls",
+    "response": "bash: ls: command not found"
+  },
+  {
+    "timestamp": "2025-12-15T16:36:39.110505Z",
+    "session_id": "efa109a2-6eb7-4f3c-b383-580298e942f4",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "whoami",
+    "response": "bash: whoami: command not found"
+  },
+  {
+    "timestamp": "2025-12-15T16:38:18.197657Z",
+    "session_id": "31d1cd5e-5d9f-4abf-9323-dba068d7eebe",
+    "ip_address": "127.0.0.1",
+    "event_type": "connection"
+  },
+  {
+    "timestamp": "2025-12-15T16:38:20.502693Z",
+    "session_id": "31d1cd5e-5d9f-4abf-9323-dba068d7eebe",
+    "ip_address": "127.0.0.1",
+    "event_type": "auth_attempt",
+    "username": "anyuser",
+    "password": "1234"
+  },
+  {
+    "timestamp": "2025-12-15T16:38:25.080797Z",
+    "session_id": "31d1cd5e-5d9f-4abf-9323-dba068d7eebe",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "ls",
+    "response": "bash: ls: command not found"
+  },
+  {
+    "timestamp": "2025-12-15T16:38:38.751038Z",
+    "session_id": "31d1cd5e-5d9f-4abf-9323-dba068d7eebe",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "whoami",
+    "response": "bash: whoami: command not found"
+  },
+  {
+    "timestamp": "2025-12-15T16:38:46.210597Z",
+    "session_id": "31d1cd5e-5d9f-4abf-9323-dba068d7eebe",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "pwd",
+    "response": "bash: pwd: command not found"
+  },
+  {
+    "timestamp": "2025-12-15T16:38:54.874385Z",
+    "session_id": "31d1cd5e-5d9f-4abf-9323-dba068d7eebe",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "cd Documents",
+    "response": ""
+  },
+  {
+    "timestamp": "2025-12-15T16:40:45.150851Z",
+    "session_id": "31d1cd5e-5d9f-4abf-9323-dba068d7eebe",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "ls",
+    "response": "bash: ls: command not found"
+  },
+  {
+    "timestamp": "2025-12-15T16:45:45.154626Z",
+    "session_id": "31d1cd5e-5d9f-4abf-9323-dba068d7eebe",
+    "ip_address": "127.0.0.1",
+    "event_type": "disconnection"
+  },
+  {
+    "timestamp": "2025-12-15T16:53:53.720347Z",
+    "session_id": "a68d302e-c4ea-4782-a550-978ba9a91990",
+    "ip_address": "127.0.0.1",
+    "event_type": "connection"
+  },
+  {
+    "timestamp": "2025-12-15T16:54:00.014358Z",
+    "session_id": "a68d302e-c4ea-4782-a550-978ba9a91990",
+    "ip_address": "127.0.0.1",
+    "event_type": "auth_attempt",
+    "username": "anyuser",
+    "password": "1234"
+  },
+  {
+    "timestamp": "2025-12-15T16:54:04.914007Z",
+    "session_id": "a68d302e-c4ea-4782-a550-978ba9a91990",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "ls",
+    "response": "bash: ls: command not found"
+  },
+  {
+    "timestamp": "2025-12-15T16:55:42.793612Z",
+    "session_id": "e69c15f0-3df3-493d-944a-5d5cad456d41",
+    "ip_address": "127.0.0.1",
+    "event_type": "connection"
+  },
+  {
+    "timestamp": "2025-12-15T16:55:51.588860Z",
+    "session_id": "e69c15f0-3df3-493d-944a-5d5cad456d41",
+    "ip_address": "127.0.0.1",
+    "event_type": "auth_attempt",
+    "username": "anyuser",
+    "password": "password"
+  },
+  {
+    "timestamp": "2025-12-15T16:56:13.432652Z",
+    "session_id": "e69c15f0-3df3-493d-944a-5d5cad456d41",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "ls",
+    "response": "Desktop\nDocuments\nDownloads\nMusic\nPictures\nPublic\nTemplates\nVideos"
+  },
+  {
+    "timestamp": "2025-12-15T16:56:27.522415Z",
+    "session_id": "e69c15f0-3df3-493d-944a-5d5cad456d41",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "cd Documents",
+    "response": ""
+  },
+  {
+    "timestamp": "2025-12-15T16:56:42.574047Z",
+    "session_id": "e69c15f0-3df3-493d-944a-5d5cad456d41",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "pwd",
+    "response": "/home/user/Documents"
+  },
+  {
+    "timestamp": "2025-12-15T16:57:45.509356Z",
+    "session_id": "e69c15f0-3df3-493d-944a-5d5cad456d41",
+    "ip_address": "127.0.0.1",
+    "event_type": "disconnection"
+  },
+  {
+    "timestamp": "2025-12-15T17:09:35.610118Z",
+    "session_id": "7bf2229d-dbed-4b66-a335-b690b9fc6545",
+    "ip_address": "127.0.0.1",
+    "event_type": "connection"
+  },
+  {
+    "timestamp": "2025-12-15T17:09:43.590037Z",
+    "session_id": "7bf2229d-dbed-4b66-a335-b690b9fc6545",
+    "ip_address": "127.0.0.1",
+    "event_type": "auth_attempt",
+    "username": "anyuser",
+    "password": "123456"
+  },
+  {
+    "timestamp": "2025-12-15T17:09:53.195476Z",
+    "session_id": "7bf2229d-dbed-4b66-a335-b690b9fc6545",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "ls",
+    "response": "Desktop\nDocuments\nDownloads\nMusic\nPictures\nPublic\nTemplates\nVideos"
+  },
+  {
+    "timestamp": "2025-12-15T17:10:04.868259Z",
+    "session_id": "7bf2229d-dbed-4b66-a335-b690b9fc6545",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "pwd",
+    "response": "/home/user"
+  },
+  {
+    "timestamp": "2025-12-15T17:10:13.192848Z",
+    "session_id": "7bf2229d-dbed-4b66-a335-b690b9fc6545",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "whoami",
+    "response": "user"
+  },
+  {
+    "timestamp": "2025-12-15T17:10:46.084437Z",
+    "session_id": "7bf2229d-dbed-4b66-a335-b690b9fc6545",
+    "ip_address": "127.0.0.1",
+    "event_type": "command",
+    "command": "cd documents",
+    "response": ""
+  },
+  {
+    "timestamp": "2025-12-15T17:15:46.087227Z",
+    "session_id": "7bf2229d-dbed-4b66-a335-b690b9fc6545",
+    "ip_address": "127.0.0.1",
+    "event_type": "disconnection"
+  }
+]
